@@ -1,0 +1,96 @@
+body {
+    margin: 0;
+    background: #151525;
+    color: #eaeaea;
+    font-family: 'TheGoodMonolith', sans-serif;
+}
+
+header {
+    background: linear-gradient(90deg, #2b2b4a, #253d61);
+    padding: 20px;
+    text-align: center;
+    border-bottom: 3px solid gold;
+}
+
+h1, h2, h3 {
+    font-family: 'Nihonium113', sans-serif;
+    color: gold;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 15px;
+    background: #1c1c33;
+}
+
+nav a {
+    color: #aaa;
+    text-decoration: none;
+    padding: 10px 15px;
+    border: 1px solid #444;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: gold;
+    border-color: gold;
+}
+
+main {
+    padding: 30px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.card {
+    background: #262643;
+    border: 2px rgb(33, 33, 57)333;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    border-color: gold;
+    transform: scale(1.02);
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 15px;
+    border: 1px solid gold;
+    color: gold;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background: gold;
+    color: black;
+}
+
+.article {
+    background: #121224;
+    padding: 25px;
+    border-left: 4px solid gold;
+}
+
+pre {
+    background: #000;
+    color: rgb(211, 239, 179);
+    padding: 15px;
+    overflow-x: auto;
+    font-family: 'TheGoodMonolith', sans-serif;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 2px solid #333;
+    margin-top: 40px;
+    font-size: 14px;
+    color: #777;
+}

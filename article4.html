@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Decision Making and Loops in Java</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.cdnfonts.com/css/thegoodmonolith" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/nihonium113-console" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="images/icon.png">
+</head>
+<body>
+
+<header>
+    <h1>Decision Making and Loops in Java</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+</nav>
+
+<main class="article">
+<p>Programming is about controlling what happens. Two key tools for this are if statements and loops.</p>
+<h2>If Statements (Making Decisions)</h2>
+<pre>
+int age = 18;
+
+if (age >= 18) {
+    System.out.println("Adult");
+} else {
+    System.out.println("Minor");
+}
+</pre>
+<p>The program checks a condition:</p>
+<ul>
+    <li>If true → first block runs</li>
+    <li>If false → second block runs</li>
+</ul>
+<h2>Multiple Conditions</h2>
+<pre>
+int score = 85;
+
+if (score >= 90) {
+    System.out.println("A");
+} else if (score >= 70) {
+    System.out.println("B");
+} else {
+    System.out.println("C");
+}
+</pre>
+<h2>Loops (Repeating Code)</h2>
+<h3>For Loop</h3>
+<pre>
+for (int i = 1; i <= 5; i++) {
+    System.out.println(i);
+}
+</pre>
+<h3>While Loop</h3>
+<pre>
+int i = 1;
+
+while (i <= 5) {
+    System.out.println(i);
+    i++;
+}
+</pre>
+<h2>Why Loops Are Powerful</h2>
+<p>Without loops, you would need to repeat code manually. Loops allow you to:</p>
+<ul>
+    <li>Save time</li>
+    <li>Automate tasks</li>
+    <li>Handle large amounts of data</li>
+</ul>
+
+</main>
+
+<footer>
+    Created by Merey and Aisha 10D • Service Unit • NIS IB • 2026
+</footer>
+
+</body>
+</html>

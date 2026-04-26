@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Variables, Data Types, and User Input</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.cdnfonts.com/css/thegoodmonolith" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/nihonium113-console" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="images/icon.png">
+</head>
+<body>
+
+<header>
+    <h1>Variables, Data Types, and User Input</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+</nav>
+
+<main class="article">
+
+<p>Variables are one of the most important concepts in programming. They allow your program to store and use data.</p>
+
+<h2>Creating Variables</h2>
+<pre>
+int age = 16;
+String name = "Alikhan";
+</pre>
+<p>Here:</p>
+<ul>
+    <li><strong>int</strong> stores numbers</li>
+    <li><strong>String</strong> stores text</li>
+</ul>
+<h2>Common Data Types</h2>
+<ul>
+    <li>int → whole numbers</li>
+    <li>double → decimals</li>
+    <li>char → single character</li>
+    <li>String → text</li>
+    <li>boolean → true/false</li>
+</ul>
+<h3>Example:</h3>
+<pre>
+int age = 16;
+String name = "Alikhan";
+</pre>
+<h2>Changing Variables</h2>
+<p>Variables can change:</p>
+<pre>
+int score = 10;
+score = 20;
+</pre>
+<h2>Taking User Input</h2>
+<p>You can also get input from a user:</p>
+<pre>
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        System.out.print("Enter your name: ");
+        String name = input.nextLine();
+
+        System.out.println("Hello " + name);
+    }
+}
+</pre>
+<p>Now your program becomes interactive.</p>
+<h2>Why This Matters</h2>
+<p>Variables allow you to:</p>
+<ul>
+    <li>Store information</li>
+    <li>Work with real data</li>
+    <li>Make programs dynamic</li>
+</ul>
+<p>Without variables, programs would be very limited.</p>
+</main>
+
+<footer>
+    Created by Merey and Aisha 10D • Service Unit • NIS IB • 2026
+</footer>
+
+</body>
+</html>
